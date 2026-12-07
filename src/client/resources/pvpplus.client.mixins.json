@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"package": "com.pvpplus.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"EntityGlowMixin",
+		"LivingEntityEventMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "pvpplus",
+	"version": "${version}",
+	"name": "PvP Plus",
+	"description": "Kalkan durumu gostergesi (yesil/kirmizi) ve tek oyunculu W-tap.",
+	"authors": ["Hakan"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.pvpplus.client.PvpPlusClient"]
+	},
+	"mixins": [
+		{ "config": "pvpplus.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
